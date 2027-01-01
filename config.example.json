@@ -1,0 +1,14 @@
+{
+  "interval_seconds": 30,
+  "routers": [
+    {
+      "name": "Example router",
+      "host": "router.example.invalid",
+      "port": 22,
+      "username": "netview-readonly",
+      "private_key": "/path/to/private/key",
+      "known_hosts": "/path/to/verified/known_hosts",
+      "interface": "ether1"
+    }
+  ]
+}
